@@ -34,8 +34,6 @@
 		F49AE9E0273B1BF20001B4F2 /* MyActivityMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyActivityMonitor.swift; sourceTree = "<group>"; };
 		F49AE9E3273FA4480001B4F2 /* MyValidationMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyValidationMonitor.swift; sourceTree = "<group>"; };
 		F4A35133270E4B0B0020434A /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
-		F4A5172127E89F5F00D0EF23 /* SwiftAP242PDMkit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = SwiftAP242PDMkit; path = ../SwiftAP242PDMkit; sourceTree = "<group>"; };
-		F4A5172227E89F5F00D0EF23 /* SwiftSDAIcore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = SwiftSDAIcore; path = ../SwiftSDAIcore; sourceTree = "<group>"; };
 		F4C0F1512746E6A900EC7C18 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -59,8 +57,6 @@
 				F4A35133270E4B0B0020434A /* LICENSE */,
 				F4C0F1512746E6A900EC7C18 /* README.md */,
 				F4245F03270BA0A7000E728C /* multipleP21ReadsSample */,
-				F4A5172127E89F5F00D0EF23 /* SwiftAP242PDMkit */,
-				F4A5172227E89F5F00D0EF23 /* SwiftSDAIcore */,
 				F4245F02270BA0A7000E728C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -125,7 +121,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
 				LastSwiftUpdateCheck = 1240;
-				LastUpgradeCheck = 2630;
+				LastUpgradeCheck = 2650;
 				TargetAttributes = {
 					F4245F00270BA0A7000E728C = {
 						CreatedOnToolsVersion = 12.4;
@@ -173,6 +169,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
@@ -238,6 +235,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
@@ -345,7 +343,7 @@
 			repositoryURL = "https://github.com/tsun7170/SwiftSDAIap242ed4";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 2.1.0;
+				minimumVersion = 2.2.0;
 			};
 		};
 		F4C5411D27367C9700B464DB /* XCRemoteSwiftPackageReference "SwiftSDAIcore" */ = {
@@ -353,7 +351,7 @@
 			repositoryURL = "https://github.com/tsun7170/SwiftSDAIcore.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 2.1.0;
+				minimumVersion = 2.2.0;
 			};
 		};
 		F4C5412527367CC700B464DB /* XCRemoteSwiftPackageReference "SwiftAP242PDMkit" */ = {
@@ -361,7 +359,7 @@
 			repositoryURL = "https://github.com/tsun7170/SwiftAP242PDMkit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 2.1.0;
+				minimumVersion = 2.2.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

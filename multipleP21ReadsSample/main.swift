@@ -7,8 +7,8 @@
 //
 
 import Foundation
-import SwiftSDAIcore
-import SwiftSDAIap242ed4
+//import SwiftSDAIcore
+//import SwiftSDAIap242ed4
 import SwiftAP242PDMkit
 
 typealias ap242 = ap242ed4
@@ -43,8 +43,7 @@ let _ = session.startEventRecording()
 session.open(repository: repository)
 
 //MARK: - start RW transaction
-let disposition = await session.performTransactionRW(
-  output: [String:ExternalReferenceLoader.ExternalReference].self)
+let disposition = await session.performTransactionRW//(output: [String:ExternalReferenceLoader.ExternalReference].self)
 { transaction in
 
   //MARK: prepare the acceptable step schema list
@@ -93,7 +92,8 @@ let disposition = await session.performTransactionRW(
 
   return await .commit(loader.externalReferences)
 }
-guard case .commit(let externalReferences) = disposition
+guard let externalReferences = disposition.output
+//guard case .commit(let externalReferences) = disposition
 else {
   fatalError("transaction aborted")
 }
@@ -141,7 +141,7 @@ await session.performTransactionVA { transaction in
     let schemaInstance = transaction.promoteSchemaInstanceToReadWrite(instance: si)
   else {
     SDAI.raiseErrorAndContinue(.SY_ERR, detail: "could not obtain schema instance[\(schemaInstanceName)] in RW mode")
-    return .abort
+    return SDAI.Disposition<Void>.abort
   }
 
   let validationMonitor = MyValidationMonitor()
@@ -165,7 +165,7 @@ await session.performTransactionVA { transaction in
     print("\n whereRuleValidationRecord: \( schemaInstance.whereRuleValidationRecord, default: "nil")" )
   }
 
-  return .commit
+  return .commit(Void())
 }
 //MARK: end VA transaction
 print("\n(3) validation complete\n\n")
