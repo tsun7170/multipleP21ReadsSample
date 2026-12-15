@@ -1,34 +1,33 @@
 {
-  "object": {
-    "pins": [
-      {
-        "package": "SwiftAP242PDMkit",
-        "repositoryURL": "https://github.com/tsun7170/SwiftAP242PDMkit.git",
-        "state": {
-          "branch": null,
-          "revision": "028b8a868dbefb2750c83011146856d1db93916e",
-          "version": "1.1.0"
-        }
-      },
-      {
-        "package": "SwiftSDAIap242",
-        "repositoryURL": "https://github.com/tsun7170/SwiftSDAIap242.git",
-        "state": {
-          "branch": null,
-          "revision": "d55ebf21abd4b85915a515aa8fa56dad7b5d059f",
-          "version": "1.1.0"
-        }
-      },
-      {
-        "package": "SwiftSDAIcore",
-        "repositoryURL": "https://github.com/tsun7170/SwiftSDAIcore.git",
-        "state": {
-          "branch": null,
-          "revision": "ebca1969f80ed01108135ad4a75d74ab1e8c4ec6",
-          "version": "1.1.0"
-        }
+  "originHash" : "38d90f4bf59fb7a33c4e0811367a1a200dd07c42fd34e0107799df08ef826c76",
+  "pins" : [
+    {
+      "identity" : "swiftap242pdmkit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tsun7170/SwiftAP242PDMkit.git",
+      "state" : {
+        "revision" : "062bec397f4b9fec8c65ccefc62303b8196c7bbf",
+        "version" : "2.3.0"
       }
-    ]
-  },
-  "version": 1
+    },
+    {
+      "identity" : "swiftsdaiap242ed4",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tsun7170/SwiftSDAIap242ed4",
+      "state" : {
+        "revision" : "cb2d8262936984895ec4b5faf0936a8e9d47ac44",
+        "version" : "2.3.0"
+      }
+    },
+    {
+      "identity" : "swiftsdaicore",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tsun7170/SwiftSDAIcore.git",
+      "state" : {
+        "revision" : "f5c3b6e424418c30138c063bc08b76ccacec770f",
+        "version" : "2.3.0"
+      }
+    }
+  ],
+  "version" : 3
 }

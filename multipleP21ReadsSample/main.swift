@@ -7,8 +7,8 @@
 //
 
 import Foundation
-//import SwiftSDAIcore
-//import SwiftSDAIap242ed4
+import SwiftSDAIcore
+import SwiftSDAIap242ed4
 import SwiftAP242PDMkit
 
 typealias ap242 = ap242ed4
@@ -22,6 +22,7 @@ let testDataFolder = ProcessInfo.processInfo.environment["TEST_DATA_FOLDER"]!
 
 //https://www.cax-if.org/cax/cax_stepLib.php
 //(not accessible any more.)
+let umbrella = URL(fileURLWithPath: testDataFolder)
 let url = URL(fileURLWithPath: testDataFolder +
               "CAx STEP FILE LIBRARY/s1-c5-214/s1-c5-214.stp"
 )
@@ -63,6 +64,7 @@ let disposition = await session.performTransactionRW//(output: [String:ExternalR
     repository: repository,
     schemaList: schemaList,
     masterFile: url,
+    umbrellaFolder: umbrella,
     monitorType: MyActivityMonitor.self )
   else {
     print("failed to create ExternalReferenceLoader")
